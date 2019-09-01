@@ -1,0 +1,3 @@
+Welcome to the UBank wiki! At the moment there is not much to see here...
+
+Go to the [screenshots](https://github.com/Tonemon/UBank/wiki/Screenshots) page to view more screenshots of my website.
