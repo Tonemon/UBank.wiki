@@ -30,6 +30,12 @@
 <summary>View screenshots from the staff login panel (http://account.ubank.me/staff/).</summary>
 <br>
 <ol>
+  1. Owner dashboard page, with access to the admin panel and staff panel. <img alt="Screenshot 1" src="https://user-images.githubusercontent.com/18640201/64077028-34a2f400-cccc-11e9-8dc0-237c5112d096.PNG"><br><br>
+  2. Admin dashboard page, with the user and staff overview page. <img alt="Screenshot 2" src="https://user-images.githubusercontent.com/18640201/64077029-34a2f400-cccc-11e9-8bd5-00dc422e2c78.PNG"><br><br>
+  3. Staff dashboard page, with the requests and questions overview page. <img alt="Screenshot 3" src="https://user-images.githubusercontent.com/18640201/64077030-353b8a80-cccc-11e9-891b-60bbd1f61f3d.PNG"><br><br>
+  4. Add new users page, where users can be added manually or from the register form on the homepage. <img alt="Screenshot 4" src="https://user-images.githubusercontent.com/18640201/64077024-34a2f400-cccc-11e9-93ad-ff7e5b40bb17.PNG"><br><br>
+  5. Display/edit users page, where users can be edited or deleted. <img alt="Screenshot 5" src="https://user-images.githubusercontent.com/18640201/64077026-34a2f400-cccc-11e9-8d92-8fc0e04f8366.PNG"><br><br>
+  6. Question review page, where all of the questions from the homepage/users panel will be answered. <img alt="Screenshot 6" src="https://user-images.githubusercontent.com/18640201/64077027-34a2f400-cccc-11e9-8b69-f69d32fc7a67.PNG"><br><br>
 </ol>
 </details>
 </p>
